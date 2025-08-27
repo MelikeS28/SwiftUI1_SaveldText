@@ -11,7 +11,7 @@ import SwiftUI
 struct SaveldTextApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            SaveldText()
         }
     }
 }
